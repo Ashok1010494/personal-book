@@ -1,0 +1,11 @@
+{
+  "id": "12muzgEACAAJ",
+  "selfLink": "https://www.googleapis.com/books/v1/volumes/12muzgEACAAJ",
+  "volumeInfo": {
+    "title": "Effective Java",
+    "authors": [
+      "Joshua Bloch"
+    ],
+    "pageCount": 416
+  }
+}
